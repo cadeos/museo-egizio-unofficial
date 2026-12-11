@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "id": "drovetti-trail",
+  "locale": "en",
+  "title": "The Nile Through Time",
+  "subtitle": "From the third floor to the Gallery of Kings",
+  "intro": "The Museo Egizio visit starts on the third floor and descends through time to the ground floor. Each clue opens with a quatrain — then a plain question: the answer is right in front of you, in the gallery.",
+  "visit_order": "Floor 3 → Floor 2 → Floor 1 → Ground floor",
+  "clues": [
+    {
+      "id": "clue-01",
+      "step": 1,
+      "room": "Floor 3 · Gallery of Writing",
+      "riddle": "At Deir el-Medina the stonecutters raised their cry,\nfor denied grain they marched with anger running high.\nA papyrus told the strike, line by flowing line,\nwith swifter hand than signs carved on the temple's shrine.\n\nWhat is that cursive script of ancient Egypt called?",
+      "password": "hieratic",
+      "accept": ["hieratic"],
+      "hint": "Find the papyrus telling of the Deir el-Medina workers' protest: the panel beside it explains which script scribes used for everyday administration.",
+      "success": "Hieratic! In the Gallery of Writing you discover how scribes shortened sacred signs for daily records.",
+      "source": {
+        "catalog": "papiri",
+        "inventory_number": "Cat. 1880",
+        "document_id": 131,
+        "title": "Strike Papyrus",
+        "page_url": "https://collezionepapiri.museoegizio.it/en-GB/document/131/",
+        "location": "Floor 3 · Gallery of Writing",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-02",
+      "step": 2,
+      "room": "Floor 2 · Room 02",
+      "riddle": "Before the pyramids rose, at Gebelein in the sand,\na body was left to the sun and the desert's dry hand.\nNo balm, no linen — only the burning air preserved the flesh,\na silent gift of heat, before the embalmer's mesh.\n\nWhat is this type of mummification called?",
+      "password": "natural",
+      "accept": ["natural", "natural mummification", "naturally"],
+      "hint": "In this room a Predynastic body lies without artificial embalming: read the label for how the museum describes its preservation.",
+      "success": "Natural mummification! Desert heat and aridity dehydrated the body millennia before embalming techniques.",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Suppl. 293",
+        "material_id": "S_293",
+        "title": "Naturally mummified adult body",
+        "page_url": "https://collezioni.museoegizio.it/en-GB/material/S_293/",
+        "location": "Museum / Floor 2 / Room 02 / Display case 01",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-03",
+      "step": 3,
+      "room": "Floor 2 · Room 03 — Tomb of Iti and Neferu",
+      "riddle": "On Iti's tomb walls the ancient hunt unfolds,\nthe man runs in the paint with a hound at his hold.\nLong of muzzle, light of foot, faster than the ass in play,\na faithful running mate upon the plastered way.\n\nWhich breed of dog runs beside Iti in the scene?",
+      "password": "greyhound",
+      "accept": ["greyhound", "levriero"],
+      "hint": "In the tomb reconstruction of Iti and Neferu, find the hunting scene: observe which dog runs beside its master.",
+      "success": "The greyhound! Iti and Neferu's wall paintings are among the oldest everyday scenes preserved in the museum.",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Suppl. 14354/01",
+        "material_id": "S_14354_01",
+        "title": "Wall painting: Iti with greyhound",
+        "page_url": "https://collezioni.museoegizio.it/en-GB/material/S_14354_01/",
+        "location": "Museum / Floor 2 / Room 03 / Wall",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-04",
+      "step": 4,
+      "room": "Floor 1 · Room 07 — Tomb of Kha",
+      "riddle": "Schiaparelli found intact the overseer's tomb of Kha,\nwith offerings stored for the eternal law.\nOn the painted casket his wife receives libations at his side,\nwhile children bring their gifts to honour the bride.\n\nWhat is the name of Kha's wife?",
+      "password": "merit",
+      "accept": ["merit"],
+      "hint": "In the display case of the painted casket, two spouses welcome gifts from their children: the work's title names them both.",
+      "success": "Merit! Tomb TT8 is unique: the complete burial goods of a craftsman couple, not of pharaohs.",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Suppl. 8212",
+        "material_id": "S_8212",
+        "title": "Casket with Kha and Merit receiving offerings",
+        "page_url": "https://collezioni.museoegizio.it/en-GB/material/S_8212/",
+        "location": "Museum / Floor 1 / Room 07 / Display case 09",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-05",
+      "step": 5,
+      "room": "Floor 1 · Royal Canon gallery",
+      "riddle": "Drovetti brought a scroll that lists the kings in rows,\nfrom Geb the earth-god to the Intermediate woes.\nYears and months of reign, cartouches in columns on the verso —\nManetho would have sold his soul for that memorial show.\n\nHow many columns of pharaohs survive on the verso?",
+      "password": "11",
+      "accept": ["11", "eleven"],
+      "hint": "Before the Turin Royal Canon, look in the explanatory text for how many vertical columns of pharaohs have survived.",
+      "success": "Eleven columns! This document is among the world's most precious for reconstructing pharaonic chronology.",
+      "source": {
+        "catalog": "papiri",
+        "inventory_number": "Cat. 1874",
+        "document_id": 97,
+        "title": "Turin King List / Royal Canon of Turin",
+        "page_url": "https://collezionepapiri.museoegizio.it/en-GB/document/97/",
+        "location": "Floor 1 · Middle and New Kingdom",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-06",
+      "step": 6,
+      "room": "Floor 1 · Room 06 DEM — Chapel of Maya",
+      "riddle": "In Maya's chapel the colours still blaze today,\nskies and feathers painted with the dust of mountains grey.\nThe green comes from a mineral born of copper and of rain,\nnot ochre red nor charcoal black — but stone from deep vein.\n\nWhat is that green pigment called?",
+      "password": "malachite",
+      "accept": ["malachite"],
+      "hint": "The technical label of Maya's Chapel lists the artists' mineral pigments: find which one comes from hydrated copper.",
+      "success": "Malachite! Maya's chapel, near Kha's tomb, is an open-air laboratory on Egyptian painting technique.",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Suppl. 7910",
+        "material_id": "S_7910",
+        "title": "Chapel of Maya",
+        "page_url": "https://collezioni.museoegizio.it/en-GB/material/S_7910/",
+        "location": "Museum / Floor 1 / Room 06 DEM / Display case 11",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-07",
+      "step": 7,
+      "room": "Ground floor · Room 14 — Gallery of Kings",
+      "riddle": "Karnak's colossus towers in the hall of kings,\nRamesses seated, crushing foes beneath his rings.\nBeside the throne a queen and prince in stone repose,\nthe pharaoh's consort praised in Theban temples' prose.\n\nWhat is the name of the queen carved at Ramesses II's feet?",
+      "password": "nefertari",
+      "accept": ["nefertari"],
+      "hint": "At the base of the seated pharaoh's colossal statue, a female figure is carved beside the prince: the object label identifies her.",
+      "success": "Nefertari! Champollion, in 1824, called this statue «the Egyptian Apollo of the Belvedere».",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Cat. 1380",
+        "material_id": "Cat_1380",
+        "title": "Statue of Ramesses II",
+        "page_url": "https://collezioni.museoegizio.it/en-GB/material/Cat_1380/",
+        "location": "Museum / Ground floor / Room 14",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-08",
+      "step": 8,
+      "room": "Ground floor · Room 14 — Gallery of Kings",
+      "riddle": "Sety II strides through the gallery of stone,\nleft leg forward, standard raised toward the unknown.\nNo Roman eagle crowns the pole, but Thebes' own sign on high —\nthe lord reborn each dawn beneath the desert sky.\n\nWhich god is shown at the top of the standard?",
+      "password": "amun",
+      "accept": ["amun", "amon", "ammon"],
+      "hint": "Look at the standard the pharaoh holds: the insignia of Thebes' patron god is shown at the top.",
+      "success": "Amun! You completed the route from the third floor to the Gallery of Kings — two thousand years of Egyptian history in eight steps.",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Cat. 1383",
+        "material_id": "Cat_1383",
+        "title": "Statue of Sety II",
+        "page_url": "https://collezioni.museoegizio.it/en-GB/material/Cat_1383/",
+        "location": "Museum / Ground floor / Room 14",
+        "on_display": true
+      }
+    }
+  ]
+}

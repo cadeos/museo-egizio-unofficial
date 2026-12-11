@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dei egizi — Dashboard Trismegistos</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="styles.css?v=34" />
+</head>
+<body>
+  <div class="dashboard">
+    <header class="topbar">
+      <div class="topbar-brand">
+        <p class="eyebrow">Trismegistos · TM Places</p>
+        <h1>Dei egizi — attestazioni geografiche</h1>
+      </div>
+      <div class="topbar-meta">
+        <p class="topbar-hint" id="visible-count">Caricamento…</p>
+        <p class="topbar-hint topbar-subhint">Selezione ad area · mappa fisica</p>
+      </div>
+    </header>
+
+    <section class="map-column" aria-label="Mappa e selezione">
+      <div class="map-panel">
+        <div id="map" role="application" aria-label="Mappa dell'Egitto con selezione ad area"></div>
+        <div class="map-legend" id="map-legend" aria-label="Legenda mappa"></div>
+      </div>
+
+      <div class="selection-bar" aria-label="Dimensione cursore di selezione">
+        <div class="selection-bar-header">
+          <span class="selection-label">Area di selezione</span>
+          <span class="selection-radius" id="selection-radius-label">45 km</span>
+        </div>
+        <div class="selection-slider-wrap">
+          <input
+            id="selection-radius-slider"
+            type="range"
+            min="8"
+            max="100"
+            step="1"
+            value="45"
+            aria-label="Raggio del cursore di selezione in chilometri"
+            aria-valuemin="8"
+            aria-valuemax="100"
+            aria-valuenow="45"
+            aria-valuetext="45 chilometri"
+          />
+        </div>
+        <p class="selection-hint">
+          Clicca sulla mappa: i dei attestati nel cerchio di
+          <span id="selection-radius-value">45</span> km compaiono nel grafo a destra (ogni click sostituisce la selezione).
+        </p>
+      </div>
+    </section>
+
+    <div
+      class="panel-resizer"
+      id="panel-resizer"
+      role="separator"
+      aria-orientation="vertical"
+      aria-label="Ridimensiona pannello grafo"
+      aria-valuemin="260"
+      aria-valuemax="640"
+      aria-valuenow="380"
+      tabindex="0"
+    ></div>
+
+    <aside class="detail-panel" id="detail-panel" aria-live="polite">
+      <div class="detail-empty">
+        <p class="detail-empty-title">Grafo di sincretismo</p>
+        <p class="detail-empty-text">Usa lo slider sotto la mappa e clicca per visualizzare i legami tra i dei nell'area.</p>
+      </div>
+    </aside>
+
+    <footer class="footer">
+      Attestazioni da
+      <a href="https://www.trismegistos.org/geo/" target="_blank" rel="noopener noreferrer">
+        Trismegistos TM Places
+      </a>
+      (CC BY-SA) · Grafo sincretismo curato · Physical map &copy;
+      <a href="https://www.esri.com/" target="_blank" rel="noopener noreferrer">Esri</a>
+      · Prototipo di ricerca
+    </footer>
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="app.js?v=34"></script>
+</body>
+</html>

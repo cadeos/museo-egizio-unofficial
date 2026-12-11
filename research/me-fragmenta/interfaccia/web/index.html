@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThothLib — Ricomposizione frammenti</title>
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PapySyn-Bench · ThothLib</p>
+        <h1>Ricomposizione frammenti di papiro</h1>
+      </div>
+      <p class="topbar-hint">POC su dati sintetici · suggerimenti da verificare</p>
+    </header>
+
+    <section class="controls" aria-label="Selezione documento e frammento">
+      <label class="field">
+        <span>Documento sintetico</span>
+        <select id="sample-select" aria-label="Documento sintetico">
+          <option value="">Caricamento…</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Frammento di partenza</span>
+        <select id="fragment-select" disabled aria-label="Frammento di partenza">
+          <option value="">Seleziona un documento</option>
+        </select>
+      </label>
+      <button id="run-btn" type="button" disabled>Analizza documento</button>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <main class="workspace">
+      <section class="panel query-panel" aria-label="Frammento selezionato">
+        <h2>Frammento selezionato</h2>
+        <div id="query-card" class="card empty">
+          <p>Scegli un documento e un frammento.</p>
+        </div>
+      </section>
+
+      <section class="panel neighbors-panel" aria-label="Cinque candidati più affini">
+        <h2>5 candidati più affini</h2>
+        <div id="neighbors-grid" class="neighbors-grid">
+          <p class="placeholder">I suggerimenti compariranno qui.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span id="metrics"></span>
+      <span>Bordo verde = vicino vero nel ground truth sintetico (solo demo)</span>
+    </footer>
+  </div>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,869 @@
+{
+  "source": "trismegistos.org/place",
+  "note": "Luoghi egizi con sezione «Gods in this toponym» sulle schede TM Places. TM non fornisce date per il collegamento dio–luogo: nessuna datazione nel seed.",
+  "places": [
+    {
+      "tm_geo_id": 34,
+      "place_label": "Abydos",
+      "gods": [
+        {
+          "god_id": 65,
+          "god_name": "Osiris"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2973,
+      "place_label": "Antinoites (nome)",
+      "gods": [
+        {
+          "god_id": 103,
+          "god_name": "Antinoos"
+        }
+      ],
+      "lat": 27.809,
+      "lon": 30.854,
+      "jitter_km": 18,
+      "note": "Nome: centro su Antinoopolis"
+    },
+    {
+      "tm_geo_id": 2774,
+      "place_label": "Antinoopolis (El-Sheikh Ibada)",
+      "gods": [
+        {
+          "god_id": 103,
+          "god_name": "Antinoos"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 237,
+      "place_label": "Aphrodito (Kom Ishgau)",
+      "gods": [
+        {
+          "god_id": 104,
+          "god_name": "Aphrodite"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 236,
+      "place_label": "Aphroditopolis (Atfih)",
+      "gods": [
+        {
+          "god_id": 104,
+          "god_name": "Aphrodite"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2724,
+      "place_label": "Aphroditopolites (nome)",
+      "gods": [
+        {
+          "god_id": 104,
+          "god_name": "Aphrodite"
+        }
+      ],
+      "lat": 29.401,
+      "lon": 31.257,
+      "jitter_km": 18,
+      "note": "Nome: centro su Aphroditopolis (Atfih)"
+    },
+    {
+      "tm_geo_id": 240,
+      "place_label": "Apias",
+      "gods": [
+        {
+          "god_id": 12,
+          "god_name": "Apis"
+        }
+      ],
+      "lat": 29.871,
+      "lon": 31.216,
+      "jitter_km": 6,
+      "note": "Apias: area Saqqara/Memphite"
+    },
+    {
+      "tm_geo_id": 269,
+      "place_label": "Apollonopolis (Edfu)",
+      "gods": [
+        {
+          "god_id": 105,
+          "god_name": "Apollon"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 3031,
+      "place_label": "Apollonopolis (El-Qeis)",
+      "gods": [
+        {
+          "god_id": 105,
+          "god_name": "Apollon"
+        }
+      ],
+      "lat": 27.451,
+      "lon": 30.818,
+      "jitter_km": 5,
+      "note": "El-Qusiya (Apollonopolis parva)"
+    },
+    {
+      "tm_geo_id": 270,
+      "place_label": "Apollonopolis (Qus)",
+      "gods": [
+        {
+          "god_id": 105,
+          "god_name": "Apollon"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2717,
+      "place_label": "Apollonopolites (nome)",
+      "gods": [
+        {
+          "god_id": 105,
+          "god_name": "Apollon"
+        }
+      ],
+      "lat": 24.981,
+      "lon": 32.867,
+      "jitter_km": 22,
+      "note": "Nome: centro su Edfu"
+    },
+    {
+      "tm_geo_id": 3017,
+      "place_label": "Apollonopolites Heptakomias",
+      "gods": [
+        {
+          "god_id": 105,
+          "god_name": "Apollon"
+        }
+      ],
+      "lat": 24.471,
+      "lon": 32.948,
+      "jitter_km": 15,
+      "note": "Heptakomias: area Kom Ombo"
+    },
+    {
+      "tm_geo_id": 3111,
+      "place_label": "Apollonos Hydreuma (Gemal)",
+      "gods": [
+        {
+          "god_id": 105,
+          "god_name": "Apollon"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 332,
+      "place_label": "Arsinoites (Fayum)",
+      "gods": [
+        {
+          "god_id": 82,
+          "god_name": "Sobek"
+        }
+      ],
+      "lat": 29.308,
+      "lon": 30.84,
+      "jitter_km": 20,
+      "note": "Nome Arsinoites: Fayum"
+    },
+    {
+      "tm_geo_id": 392,
+      "place_label": "Bakchias (Kom el-Atl)",
+      "gods": [
+        {
+          "god_id": 111,
+          "god_name": "Dionysos"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 463,
+      "place_label": "Boubastos (Fayum village)",
+      "gods": [
+        {
+          "god_id": 233,
+          "god_name": "Bastet"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 462,
+      "place_label": "Boubastos (Tell Basta)",
+      "gods": [
+        {
+          "god_id": 233,
+          "god_name": "Bastet"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 469,
+      "place_label": "Bousiris (Abusir)",
+      "gods": [
+        {
+          "god_id": 65,
+          "god_name": "Osiris"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 3686,
+      "place_label": "Bouto",
+      "gods": [
+        {
+          "god_id": 98,
+          "god_name": "Wadjet"
+        }
+      ],
+      "lat": 31.192,
+      "lon": 30.747,
+      "jitter_km": 4,
+      "note": "Bouto (variante TM)"
+    },
+    {
+      "tm_geo_id": 3685,
+      "place_label": "Bouto (Tell el-Fara'un)",
+      "gods": [
+        {
+          "god_id": 98,
+          "god_name": "Wadjet"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 5089,
+      "place_label": "Chenoboskia (Qasr el-Saiyad)",
+      "gods": [
+        {
+          "god_id": 166,
+          "god_name": "Set"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2633,
+      "place_label": "Contra Apollonopolis (Redesiya)",
+      "gods": [
+        {
+          "god_id": 105,
+          "god_name": "Apollon"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 565,
+      "place_label": "Dionysias (Qasr Qarun)",
+      "gods": [
+        {
+          "god_id": 111,
+          "god_name": "Dionysos"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 4078,
+      "place_label": "Dios (Abu Qurayyah)",
+      "gods": [
+        {
+          "god_id": 131,
+          "god_name": "Zeus"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 575,
+      "place_label": "Dios Polis (Tell el-Balamun)",
+      "gods": [
+        {
+          "god_id": 131,
+          "god_name": "Zeus"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 576,
+      "place_label": "Dios Polis (Thebes east)",
+      "gods": [
+        {
+          "god_id": 131,
+          "god_name": "Zeus"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 611,
+      "place_label": "Eileithyiopolis (El-Kab)",
+      "gods": [
+        {
+          "god_id": 722,
+          "god_name": "Eileithyia"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 3223,
+      "place_label": "Eileithyiopolites (nome)",
+      "gods": [
+        {
+          "god_id": 722,
+          "god_name": "Eileithyia"
+        }
+      ],
+      "lat": 25.143,
+      "lon": 32.797,
+      "jitter_km": 18,
+      "note": "Nome: El-Kab"
+    },
+    {
+      "tm_geo_id": 745,
+      "place_label": "Hatarbechis",
+      "gods": [
+        {
+          "god_id": 104,
+          "god_name": "Aphrodite"
+        },
+        {
+          "god_id": 655,
+          "god_name": "Harbekis"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 761,
+      "place_label": "Heliopolis (Tell Hisn)",
+      "gods": [
+        {
+          "god_id": 16,
+          "god_name": "Atoum"
+        },
+        {
+          "god_id": 67,
+          "god_name": "Ra"
+        },
+        {
+          "god_id": 114,
+          "god_name": "Helios"
+        },
+        {
+          "god_id": 202,
+          "god_name": "Sol"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 3088,
+      "place_label": "Heliopolites (nome)",
+      "gods": [
+        {
+          "god_id": 67,
+          "god_name": "Ra"
+        },
+        {
+          "god_id": 16,
+          "god_name": "Atoum"
+        },
+        {
+          "god_id": 114,
+          "god_name": "Helios"
+        },
+        {
+          "god_id": 202,
+          "god_name": "Sol"
+        }
+      ],
+      "lat": 30.129,
+      "lon": 31.308,
+      "jitter_km": 18,
+      "note": "Nome Heliopolites"
+    },
+    {
+      "tm_geo_id": 4364,
+      "place_label": "Hephaisteion (Memphis)",
+      "gods": [
+        {
+          "god_id": 71,
+          "god_name": "Ptah"
+        }
+      ],
+      "lat": 29.845,
+      "lon": 31.264,
+      "jitter_km": 4,
+      "note": "Hephaisteion, Memphis"
+    },
+    {
+      "tm_geo_id": 4346,
+      "place_label": "Herakleion",
+      "gods": [
+        {
+          "god_id": 117,
+          "god_name": "Herakles"
+        }
+      ],
+      "lat": 31.308,
+      "lon": 30.07,
+      "jitter_km": 6,
+      "note": "Herakleion (Aboukir Bay)"
+    },
+    {
+      "tm_geo_id": 801,
+      "place_label": "Herakleopolis (Ihnasya el-Medina)",
+      "gods": [
+        {
+          "god_id": 117,
+          "god_name": "Herakles"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2713,
+      "place_label": "Herakleopolites (nome)",
+      "gods": [
+        {
+          "god_id": 117,
+          "god_name": "Herakles"
+        }
+      ],
+      "lat": 29.095,
+      "lon": 30.955,
+      "jitter_km": 18,
+      "note": "Nome Herakleopolites"
+    },
+    {
+      "tm_geo_id": 812,
+      "place_label": "Hermonthis (Armant)",
+      "gods": [
+        {
+          "god_id": 51,
+          "god_name": "Montou"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 817,
+      "place_label": "Hermopolis (Damanhur)",
+      "gods": [
+        {
+          "god_id": 32,
+          "god_name": "Horos"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 816,
+      "place_label": "Hermopolis (El-Ashmunein)",
+      "gods": [
+        {
+          "god_id": 118,
+          "god_name": "Hermes"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 815,
+      "place_label": "Hermopolis (El-Baqliya)",
+      "gods": [
+        {
+          "god_id": 118,
+          "god_name": "Hermes"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 813,
+      "place_label": "Hermopolis (Fayum chorion)",
+      "gods": [
+        {
+          "god_id": 118,
+          "god_name": "Hermes"
+        }
+      ],
+      "lat": 29.45,
+      "lon": 30.94,
+      "jitter_km": 8,
+      "note": "Hermopolis chorion (Fayum)"
+    },
+    {
+      "tm_geo_id": 2720,
+      "place_label": "Hermopolites (nome)",
+      "gods": [
+        {
+          "god_id": 118,
+          "god_name": "Hermes"
+        }
+      ],
+      "lat": 27.771,
+      "lon": 30.812,
+      "jitter_km": 18,
+      "note": "Nome Hermopolites"
+    },
+    {
+      "tm_geo_id": 13524,
+      "place_label": "Ipet-sout (Karnak)",
+      "gods": [
+        {
+          "god_id": 131,
+          "god_name": "Zeus"
+        }
+      ],
+      "lat": 25.718,
+      "lon": 32.657,
+      "note": "Coordinate manuali: assenti in GeoResponder"
+    },
+    {
+      "tm_geo_id": 920,
+      "place_label": "Isieion (Behbeit el-Hagar)",
+      "gods": [
+        {
+          "god_id": 39,
+          "god_name": "Isis"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 1057,
+      "place_label": "Kerkeosiris",
+      "gods": [
+        {
+          "god_id": 65,
+          "god_name": "Osiris"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 1063,
+      "place_label": "Kerkesephis",
+      "gods": [
+        {
+          "god_id": 31,
+          "god_name": "Harsaphes"
+        }
+      ],
+      "lat": 29.205,
+      "lon": 30.625,
+      "jitter_km": 5,
+      "note": "Kerkesephis (Fayum)"
+    },
+    {
+      "tm_geo_id": 1067,
+      "place_label": "Kerkesoucha",
+      "gods": [
+        {
+          "god_id": 82,
+          "god_name": "Sobek"
+        }
+      ],
+      "lat": 29.283,
+      "lon": 30.782,
+      "jitter_km": 5,
+      "note": "Kerkesoucha (Kom Ushim)"
+    },
+    {
+      "tm_geo_id": 1073,
+      "place_label": "Kerkethoeris (Kom el-Khamsin)",
+      "gods": [
+        {
+          "god_id": 93,
+          "god_name": "Thoeris"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 1245,
+      "place_label": "Letopolis (Ausim)",
+      "gods": [
+        {
+          "god_id": 32,
+          "god_name": "Horos"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 1244,
+      "place_label": "Letopolis (Fayum village)",
+      "gods": [
+        {
+          "god_id": 122,
+          "god_name": "Leto"
+        }
+      ],
+      "lat": 29.352,
+      "lon": 30.582,
+      "jitter_km": 5,
+      "note": "Letopolis villaggio (Fayum)"
+    },
+    {
+      "tm_geo_id": 1344,
+      "place_label": "Memphis",
+      "gods": [
+        {
+          "god_id": 71,
+          "god_name": "Ptah"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 474,
+      "place_label": "Memphites (nome)",
+      "gods": [
+        {
+          "god_id": 98,
+          "god_name": "Wadjet"
+        }
+      ],
+      "lat": 29.845,
+      "lon": 31.264,
+      "jitter_km": 20,
+      "note": "Nome Memphites"
+    },
+    {
+      "tm_geo_id": 1351,
+      "place_label": "Mendes (Tell el-Rub'a)",
+      "gods": [
+        {
+          "god_id": 17,
+          "god_name": "Banebdjet"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 1148,
+      "place_label": "Momemphis (Kom el-Hisn)",
+      "gods": [
+        {
+          "god_id": 98,
+          "god_name": "Wadjet"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 3156,
+      "place_label": "Myos Hormos (Quseir el-Qadim)",
+      "gods": [
+        {
+          "god_id": 104,
+          "god_name": "Aphrodite"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 1433,
+      "place_label": "Neilopolis (Tell el-Rusas)",
+      "gods": [
+        {
+          "god_id": 23,
+          "god_name": "Hapi"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2047,
+      "place_label": "Paneion (El-Kanayis)",
+      "gods": [
+        {
+          "god_id": 127,
+          "god_name": "Pan"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 3668,
+      "place_label": "Paraitonion (Mersa Matruh)",
+      "gods": [
+        {
+          "god_id": 102,
+          "god_name": "Ammon"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 1628,
+      "place_label": "Pathyris (Gebelein)",
+      "gods": [
+        {
+          "god_id": 104,
+          "god_name": "Aphrodite"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2297,
+      "place_label": "Patoumos (Tell el-Maskhuta)",
+      "gods": [
+        {
+          "god_id": 16,
+          "god_name": "Atoum"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 1662,
+      "place_label": "Pelousion (Tell el-Farama)",
+      "gods": [
+        {
+          "god_id": 6,
+          "god_name": "Amoun"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 1690,
+      "place_label": "Peri Thebas (Theban area)",
+      "gods": [
+        {
+          "god_id": 131,
+          "god_name": "Zeus"
+        }
+      ],
+      "lat": 25.699,
+      "lon": 32.639,
+      "jitter_km": 12,
+      "note": "Area tebana"
+    },
+    {
+      "tm_geo_id": 2723,
+      "place_label": "Phathor",
+      "gods": [
+        {
+          "god_id": 27,
+          "god_name": "Hathor"
+        }
+      ],
+      "lat": 29.3,
+      "lon": 30.7,
+      "jitter_km": 8,
+      "note": "Phathor (Fayum)"
+    },
+    {
+      "tm_geo_id": 1767,
+      "place_label": "Philai",
+      "gods": [
+        {
+          "god_id": 39,
+          "god_name": "Isis"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 10834,
+      "place_label": "Semenou-Horos",
+      "gods": [
+        {
+          "god_id": 32,
+          "god_name": "Horos"
+        }
+      ],
+      "lat": 29.25,
+      "lon": 30.75,
+      "jitter_km": 6,
+      "note": "Semenou-Horos (Fayum)"
+    },
+    {
+      "tm_geo_id": 10638,
+      "place_label": "Serapeum (Saqqara)",
+      "gods": [
+        {
+          "god_id": 130,
+          "god_name": "Sarapis"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2105,
+      "place_label": "Setis (Sehel Island)",
+      "gods": [
+        {
+          "god_id": 111,
+          "god_name": "Dionysos"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2899,
+      "place_label": "Sinary (Sinara)",
+      "gods": [
+        {
+          "god_id": 607,
+          "god_name": "Haryotes"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 3203,
+      "place_label": "Speos Artemidos (Istabl Antar)",
+      "gods": [
+        {
+          "god_id": 107,
+          "god_name": "Artemis"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2252,
+      "place_label": "Tanis (San el-Hagar)",
+      "gods": [
+        {
+          "god_id": 6,
+          "god_name": "Amoun"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2312,
+      "place_label": "Tentyris (Dendera)",
+      "gods": [
+        {
+          "god_id": 27,
+          "god_name": "Hathor"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2997,
+      "place_label": "Tentyrites (nome)",
+      "gods": [
+        {
+          "god_id": 27,
+          "god_name": "Hathor"
+        }
+      ],
+      "lat": 26.14,
+      "lon": 32.669,
+      "jitter_km": 18,
+      "note": "Nome Tentyrites (Dendera)"
+    },
+    {
+      "tm_geo_id": 2318,
+      "place_label": "Terenouthis (Kom Abu Billo)",
+      "gods": [
+        {
+          "god_id": 27,
+          "god_name": "Hathor"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 2427,
+      "place_label": "Tilothis - Neilopolis (El-Dallas)",
+      "gods": [
+        {
+          "god_id": 125,
+          "god_name": "Neilos"
+        }
+      ]
+    },
+    {
+      "tm_geo_id": 5162,
+      "place_label": "Tripheion (Wannina)",
+      "gods": [
+        {
+          "god_id": 96,
+          "god_name": "Thriphis"
+        }
+      ]
+    }
+  ]
+}

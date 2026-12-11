@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>Scarica ritratto · Unofficial</title>
+  <link rel="stylesheet" href="/styles.css?v=1" />
+</head>
+<body class="share-body">
+  <div class="share-app">
+    <header class="header">
+      <p class="eyebrow">Museo Egizio · Unofficial</p>
+      <h1>Il tuo ritratto parietale</h1>
+    </header>
+    <main class="main share-main">
+      <div id="share-loading" class="status">Caricamento…</div>
+      <div id="share-error" class="status error hidden"></div>
+      <img id="share-image" class="result-image hidden" alt="Ritratto parietale" />
+      <p id="share-hint" class="hint hidden">
+        Tieni premuto sull'immagine (iOS) o usa il pulsante per salvarla e condividerla nelle Stories.
+      </p>
+      <a id="share-download" class="btn btn-primary hidden" download="museo-egizio-ritratto.png">Scarica immagine</a>
+    </main>
+    <footer class="footer">Link temporaneo · scade automaticamente</footer>
+  </div>
+  <script src="/share.js?v=1"></script>
+</body>
+</html>

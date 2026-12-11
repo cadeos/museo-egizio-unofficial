@@ -1,0 +1,13 @@
+llm:
+  api_key: ""  # oppure LLM_API_KEY in .env
+  provider: "default"  # adapter POC; sostituibile con altri provider
+  image_model: "gpt-image-1"
+
+server:
+  host: "0.0.0.0"
+  port: 8092
+  # URL pubblico per QR (es. http://192.168.1.10:8092 su rete museo)
+  public_base_url: ""
+
+share:
+  ttl_minutes: 120

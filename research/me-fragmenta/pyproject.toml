@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "me-fragmenta"
+version = "0.1.0"
+description = "Fragmenta: ricomposizione di frammenti di papiro (coarse-to-fine) e UI per il ricercatore"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.0",
+    "numpy>=2.0.0",
+    "opencv-python-headless>=4.10.0",
+    "pillow>=11.0.0",
+    "pydantic>=2.10.0",
+    "shapely>=2.0.0",
+    "typer>=0.15.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+pm = [
+    "h5py>=3.11.0",
+    "papyrus-matching @ git+https://github.com/mesnico/papyrus-matching.git",
+]
+
+[project.scripts]
+me-fragmenta = "me_fragmenta.cli:app"
+me-fragmenta-ui = "me_fragmenta.interfaccia.serve:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["me_fragmenta*", "fragmenta*"]
+
+[tool.pytest.ini_options]
+markers = [
+    "live: hits external services (run with LIVE_TESTS=1)",
+]

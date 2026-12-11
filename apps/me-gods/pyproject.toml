@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "me-gods"
+version = "0.1.0"
+description = "Dashboard geografica delle attestazioni di divinità egizie da Trismegistos TM Places"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[project.scripts]
+me-gods-bootstrap = "me_gods.bootstrap:main"
+me-gods = "me_gods.serve:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/me_gods"]

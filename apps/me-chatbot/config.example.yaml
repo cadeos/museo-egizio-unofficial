@@ -1,0 +1,34 @@
+# Copia in config.yaml e inserisci la chiave OpenAI.
+# In alternativa: export OPENAI_API_KEY=sk-...
+
+openai:
+  api_key: ""  # oppure lascia vuoto e usa OPENAI_API_KEY
+  model: gpt-5
+  temperature: 0.3
+
+server:
+  host: 127.0.0.1
+  port: 8080
+  dev: true  # mostra token e costi stimati sotto ogni risposta
+
+# Tariffe USD per 1M token (stima costi, agnostica al provider).
+# Le chiavi sono prefissi del model id (es. gpt-5, gpt-4o-mini).
+pricing:
+  models:
+    gpt-5:
+      input: 2.5
+      output: 10.0
+    default:
+      input: 1.0
+      output: 3.0
+
+mcp:
+  papiri:
+    command: ../../connectors/me-papiri-mcp/.venv/bin/me-papiri-mcp
+    args: []
+  collezioni:
+    command: ../../connectors/me-collezioni-mcp/.venv/bin/me-collezioni-mcp
+    args: []
+  sito:
+    command: ../../connectors/me-sito-mcp/.venv/bin/me-sito-mcp
+    args: []

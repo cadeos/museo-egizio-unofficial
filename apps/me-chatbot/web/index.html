@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interroga il Museo Egizio · Unofficial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/styles.css?v=9" />
+</head>
+<body>
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="section-label">ASSISTENTE OPEN ACCESS</p>
+      <h2>Interroga il Museo Egizio</h2>
+      <p>
+        Formula una domanda: l'assistente consulta le fonti pubbliche disponibili e mostra quali sezioni sta contattando.
+      </p>
+    </div>
+  </section>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="info-card">
+        <h2>Fonti consultabili</h2>
+        <ul class="sources-list">
+          <li><strong>Sito del museo</strong> — <a href="https://www.museoegizio.it/" target="_blank" rel="noopener noreferrer">museoegizio.it</a></li>
+          <li><strong>Reperti</strong> — <a href="https://collezioni.museoegizio.it/" target="_blank" rel="noopener noreferrer">collezioni.museoegizio.it</a></li>
+          <li><strong>Papiri</strong> — <a href="https://collezionepapiri.museoegizio.it/" target="_blank" rel="noopener noreferrer">collezionepapiri.museoegizio.it</a></li>
+        </ul>
+      </section>
+      <section class="info-card examples">
+        <h2>Esempi</h2>
+        <button type="button" class="example-btn">Storia del Museo Egizio di Torino</button>
+        <button type="button" class="example-btn">Papiro delle Miniere di Torino</button>
+        <button type="button" class="example-btn">Sarcofago di Kha nella collezione</button>
+      </section>
+    </aside>
+
+    <section class="chat-panel">
+      <div id="messages" class="messages" role="log" aria-live="polite"></div>
+      <form id="chat-form" class="composer">
+        <textarea
+          id="message-input"
+          rows="2"
+          placeholder="Chiedi su papiri, reperti o contenuti del sito del museo…"
+          required
+        ></textarea>
+        <button type="submit" id="send-btn">Invia</button>
+      </form>
+      <p class="disclaimer">POC non ufficiale. Dati da fonti open access del Museo Egizio.</p>
+    </section>
+  </main>
+
+  <script src="/assets/app.js?v=8" type="module"></script>
+</body>
+</html>

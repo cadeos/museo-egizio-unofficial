@@ -1,0 +1,143 @@
+{
+  "protocol": {
+    "task": "join_retrieval_global_pool",
+    "global_pool": true,
+    "test_catalog_ids": [
+      "tpop.24.unknown",
+      "tpop.9.unknown"
+    ],
+    "train_documents": [
+      "tpop.17.unknown",
+      "tpop.21.unknown",
+      "tpop.23.unknown",
+      "tpop.37.unknown",
+      "tpop.4.unknown",
+      "tpop.43.unknown",
+      "tpop.47.unknown",
+      "tpop.49.unknown",
+      "tpop.5.unknown",
+      "tpop.60.unknown"
+    ],
+    "leakage_control": "document-level holdout; negatives include other papyri",
+    "reference_repo": "https://github.com/mesnico/papyrus-matching"
+  },
+  "reports": [
+    {
+      "matcher": "random",
+      "reference_method": "mesnico/papyrus-matching (contour-contact baseline, CPU)",
+      "pool_fragments": 544,
+      "pool_joins": 173,
+      "test_catalog_ids": [
+        "tpop.24.unknown",
+        "tpop.9.unknown"
+      ],
+      "test_joins": 40,
+      "retrieval": {
+        "queries": 80,
+        "recall_at_1": 0.0,
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0375,
+        "mrr": 0.01101346047258214,
+        "same_doc_top1_rate": 0.1125
+      },
+      "pairwise": {
+        "pairwise_accuracy": 0.4583333333333333,
+        "precision": 0.16417910447761194,
+        "recall": 0.55,
+        "f1": 0.2528735632183908,
+        "tp": 44,
+        "fp": 224,
+        "fn": 36,
+        "tn": 176
+      },
+      "performance": {
+        "wall_time_s": 0.017858666004030965,
+        "queries_per_s": 4479.61790549993,
+        "pair_evaluations_per_s": 0.0
+      },
+      "compute": {
+        "pair_evaluations": 0,
+        "contact_hypotheses": 0,
+        "avg_candidates_per_query": 543
+      }
+    },
+    {
+      "matcher": "area_bbox",
+      "reference_method": "mesnico/papyrus-matching (contour-contact baseline, CPU)",
+      "pool_fragments": 544,
+      "pool_joins": 173,
+      "test_catalog_ids": [
+        "tpop.24.unknown",
+        "tpop.9.unknown"
+      ],
+      "test_joins": 40,
+      "retrieval": {
+        "queries": 80,
+        "recall_at_1": 0.0375,
+        "recall_at_5": 0.15,
+        "recall_at_10": 0.2,
+        "mrr": 0.10728271806262084,
+        "same_doc_top1_rate": 1.0
+      },
+      "pairwise": {
+        "pairwise_accuracy": 0.8833333333333333,
+        "precision": 0.7142857142857143,
+        "recall": 0.5,
+        "f1": 0.588235294117647,
+        "tp": 40,
+        "fp": 16,
+        "fn": 40,
+        "tn": 384
+      },
+      "performance": {
+        "wall_time_s": 0.00895587500417605,
+        "queries_per_s": 8932.683848612967,
+        "pair_evaluations_per_s": 4912976.116737132
+      },
+      "compute": {
+        "pair_evaluations": 44000,
+        "contact_hypotheses": 0,
+        "avg_candidates_per_query": 543
+      }
+    },
+    {
+      "matcher": "contour_contact",
+      "reference_method": "mesnico/papyrus-matching (contour-contact baseline, CPU)",
+      "pool_fragments": 544,
+      "pool_joins": 173,
+      "test_catalog_ids": [
+        "tpop.24.unknown",
+        "tpop.9.unknown"
+      ],
+      "test_joins": 40,
+      "retrieval": {
+        "queries": 80,
+        "recall_at_1": 0.0,
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "mrr": 0.006709133884901337,
+        "same_doc_top1_rate": 0.0
+      },
+      "pairwise": {
+        "pairwise_accuracy": 0.16875,
+        "precision": 0.16701461377870563,
+        "recall": 1.0,
+        "f1": 0.28622540250447226,
+        "tp": 80,
+        "fp": 399,
+        "fn": 0,
+        "tn": 1
+      },
+      "performance": {
+        "wall_time_s": 45.615902334000566,
+        "queries_per_s": 1.7537743617179458,
+        "pair_evaluations_per_s": 964.5758989448702
+      },
+      "compute": {
+        "pair_evaluations": 44000,
+        "contact_hypotheses": 1584000,
+        "avg_candidates_per_query": 543
+      }
+    }
+  ]
+}

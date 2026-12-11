@@ -1,0 +1,56 @@
+# ─── Secrets & local config (commit ONLY the *.example templates) ─────────────
+.env
+.env.*
+!.env.example
+config.yaml
+config.yml
+!config.example.yaml
+!config.example.yml
+*.secret
+credentials*
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# ─── Compiled C extensions (rebuilt from the committed *.c sources) ────────────
+*.so
+
+# ─── OS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+
+# ─── Heavy / downloaded / generated data (see each module README for fetch) ────
+# research/me-hieratica — Tabin PaPYrus dataset, scaricato con `me-hieratica fetch-data`
+research/me-hieratica/data/tabin-stats/
+research/me-hieratica/data/tabin-ocr/
+# research/me-fragmenta — dataset sintetico (rigenerabile con `me-fragmenta generate`)
+research/me-fragmenta/data/raw/
+research/me-fragmenta/data/synthetic/
+# research/me-fragmenta — cache/pesi papyrus-matching (modello neurale di confronto)
+research/me-fragmenta/data/benchmark/papyrus_matching/
+
+# Large binaries anywhere (pesi modello, archivi, immagini raster di dataset)
+*.ckpt
+*.hdf5
+*.h5
+*.zip
+*.npy
+*.npz
+
+# Intermediate resumable benchmark checkpoints (i JSON di risultato finali restano)
+*.checkpoint.json
+
+# ─── Local tooling (never commit) ─────────────────────────────────────────────
+.claude/
+.cursor/
+
+# ─── Third-party HTML pages used by live/parser tests (fetch yourself, see tests/fixtures/README.md)
+connectors/*/tests/fixtures/*.html

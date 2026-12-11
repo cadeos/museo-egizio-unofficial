@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaPYrus+ — Identificazione segni</title>
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Tabin dataset · PaPYrus+</p>
+        <h1>Identificazione segni geroglifici</h1>
+      </div>
+      <p class="topbar-hint">POC su metriche precalcolate · candidati da verificare</p>
+    </header>
+
+    <section class="controls" aria-label="Selezione segno e profilo">
+      <label class="field">
+        <span>Codice Gardiner</span>
+        <select id="code-select" aria-label="Codice Gardiner">
+          <option value="">Caricamento…</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Istanza (query)</span>
+        <select id="sign-select" disabled aria-label="Istanza query">
+          <option value="">Seleziona un codice</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Profilo</span>
+        <select id="quality-select" aria-label="Profilo velocità/accuratezza">
+          <option value="fast">fast (v3)</option>
+          <option value="accurate">accurate (v4 multi-scala)</option>
+        </select>
+      </label>
+      <button id="run-btn" type="button" disabled>Identifica segno</button>
+      <button id="sample-btn" type="button" class="ghost">Campione casuale</button>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <main class="workspace">
+      <section class="panel query-panel" aria-label="Segno selezionato">
+        <h2>Segno selezionato</h2>
+        <div id="query-card" class="card empty">
+          <p>Scegli un codice Gardiner e un’istanza.</p>
+        </div>
+      </section>
+
+      <section class="panel neighbors-panel" aria-label="Dieci candidati più affini">
+        <h2>10 candidati più affini</h2>
+        <div id="neighbors-grid" class="neighbors-grid">
+          <p class="placeholder">I suggerimenti compariranno qui.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span id="metrics"></span>
+      <span>Bordo verde = stessa classe Gardiner del ground truth (solo demo)</span>
+    </footer>
+  </div>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

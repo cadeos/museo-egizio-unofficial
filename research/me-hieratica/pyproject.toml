@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "me-hieratica"
+version = "0.1.0"
+description = "Hieratica — riconoscimento segni ieratici (Gardiner) via multi-scale morphological fusion; estende PaPYrus (Tabin 2022)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.0",
+    "numpy>=2.0.0",
+    "numba>=0.61.0",
+    "typer>=0.15.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3.0"]
+
+[project.scripts]
+me-hieratica = "hieratica.cli:app"
+me-hieratica-ui = "hieratica.interfaccia.serve:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

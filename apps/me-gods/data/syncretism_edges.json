@@ -1,0 +1,293 @@
+{
+  "source": "curated_poc",
+  "note": "Grafo curato di sincretismo tra TM Gods. line_style: solid (fusione/sincretismo), dashed (affinità intra-tradizione), dotted (equazione egizio ↔ greco-romano).",
+  "line_style_legend": {
+    "solid": "Sincretismo o fusione attestata",
+    "dashed": "Affinità (famiglia, triade, funzione simile)",
+    "dotted": "Equazione o assimilazione dio egizio ↔ dio greco-romano"
+  },
+  "edges": [
+    {
+      "god_a": 6, "god_b": 102, "strength": 0.95, "type": "identity", "line_style": "solid",
+      "label": "Amoun e Ammon sono varianti linguistiche dello stesso Amon.",
+      "source_label": "TM Gods",
+      "source_url": "https://www.trismegistos.org/god/6"
+    },
+    {
+      "god_a": 6, "god_b": 67, "strength": 0.9, "type": "fusion", "line_style": "solid",
+      "label": "Amun-Ra: fusione teologica del dio solare nel Nuovo Regno.",
+      "source_label": "Assmann, Storia della religione egizia",
+      "source_url": "https://www.trismegistos.org/god/67"
+    },
+    {
+      "god_a": 67, "god_b": 102, "strength": 0.9, "type": "fusion", "line_style": "solid",
+      "label": "Amun-Ra: sintesi di Amon e Ra nella teologia tebana.",
+      "source_label": "Assmann, Storia della religione egizia",
+      "source_url": "https://www.trismegistos.org/god/102"
+    },
+    {
+      "god_a": 16, "god_b": 67, "strength": 0.86, "type": "fusion", "line_style": "solid",
+      "label": "Atum-Ra: ciclo solare eliopolitano, forma serale e mattutina del sole.",
+      "source_label": "Hornung, Conoscenze segrete degli Egizi",
+      "source_url": "https://www.trismegistos.org/god/16"
+    },
+    {
+      "god_a": 12, "god_b": 130, "strength": 0.95, "type": "fusion", "line_style": "solid",
+      "label": "Serapis nasce dalla fusione tolemaica di Osiris con il toro Apis.",
+      "source_label": "Bricault & Versluys, Isis on the Nile",
+      "source_url": "https://www.trismegistos.org/god/130"
+    },
+    {
+      "god_a": 65, "god_b": 130, "strength": 0.95, "type": "fusion", "line_style": "solid",
+      "label": "Serapis è la forma sincretica di Osiris in età tolemaica.",
+      "source_label": "Bricault & Versluys, Isis on the Nile",
+      "source_url": "https://www.trismegistos.org/god/130"
+    },
+    {
+      "god_a": 71, "god_b": 130, "strength": 0.72, "type": "fusion", "line_style": "solid",
+      "label": "Serapis è legato al culto memfita di Ptah-Apis.",
+      "source_label": "Bricault & Versluys, Isis on the Nile",
+      "source_url": "https://www.trismegistos.org/god/71"
+    },
+    {
+      "god_a": 12, "god_b": 71, "strength": 0.62, "type": "fusion", "line_style": "solid",
+      "label": "Ptah-Apis: il toro sacro di Menfi associato a Ptah.",
+      "source_label": "Hornung, Conoscenze segrete degli Egizi",
+      "source_url": "https://www.trismegistos.org/god/12"
+    },
+    {
+      "god_a": 23, "god_b": 125, "strength": 0.85, "type": "identity", "line_style": "solid",
+      "label": "Hapi e Neilos sono personificazioni del Nilo in tradizioni egizia e greca.",
+      "source_label": "TM Gods",
+      "source_url": "https://www.trismegistos.org/god/23"
+    },
+    {
+      "god_a": 65, "god_b": 103, "strength": 0.76, "type": "fusion", "line_style": "solid",
+      "label": "Antinoos divinizzato come Osiris-Antinoos nel culto imperiale.",
+      "source_label": "Vout, Power and eroticism",
+      "source_url": "https://www.trismegistos.org/god/103"
+    },
+    {
+      "god_a": 32, "god_b": 655, "strength": 0.86, "type": "identity", "line_style": "solid",
+      "label": "Harbekis (Harpokrates) è la forma infantile di Horus.",
+      "source_label": "TM Gods",
+      "source_url": "https://www.trismegistos.org/god/655"
+    },
+    {
+      "god_a": 32, "god_b": 607, "strength": 0.8, "type": "identity", "line_style": "solid",
+      "label": "Haryotes è una forma locale di Horus.",
+      "source_label": "TM Gods",
+      "source_url": "https://www.trismegistos.org/god/607"
+    },
+    {
+      "god_a": 32, "god_b": 39, "strength": 0.88, "type": "triad", "line_style": "dashed",
+      "label": "Nella triade osiriaca Isis è madre di Horus.",
+      "source_label": "Plutarco, De Iside et Osiride",
+      "source_url": "https://www.trismegistos.org/god/39"
+    },
+    {
+      "god_a": 32, "god_b": 65, "strength": 0.82, "type": "triad", "line_style": "dashed",
+      "label": "Horus è figlio di Osiris nella triade memfita e osiriaca.",
+      "source_label": "Plutarco, De Iside et Osiride",
+      "source_url": "https://www.trismegistos.org/god/32"
+    },
+    {
+      "god_a": 39, "god_b": 65, "strength": 0.92, "type": "triad", "line_style": "dashed",
+      "label": "Isis e Osiris formano la coppia centrale del ciclo osiriaco.",
+      "source_label": "Plutarco, De Iside et Osiride",
+      "source_url": "https://www.trismegistos.org/god/65"
+    },
+    {
+      "god_a": 39, "god_b": 655, "strength": 0.68, "type": "triad", "line_style": "dashed",
+      "label": "Isis è madre di Harpokrates nella iconografia greco-egizia.",
+      "source_label": "Bricault & Versluys, Isis on the Nile",
+      "source_url": "https://www.trismegistos.org/god/655"
+    },
+    {
+      "god_a": 27, "god_b": 39, "strength": 0.58, "type": "affinity", "line_style": "dashed",
+      "label": "In età tarda Isis e Hathor condividono funzioni di dea regina e nutrice.",
+      "source_label": "Hornung, Conoscenze segrete degli Egizi",
+      "source_url": "https://www.trismegistos.org/god/27"
+    },
+    {
+      "god_a": 67, "god_b": 105, "strength": 0.35, "type": "affinity", "line_style": "dashed",
+      "label": "Affinità solare: Ra e Apollon non sono equivalenti nel pantheon greco.",
+      "source_label": "Hornung, Conoscenze segrete degli Egizi",
+      "source_url": "https://www.trismegistos.org/god/67"
+    },
+    {
+      "god_a": 105, "god_b": 114, "strength": 0.52, "type": "affinity", "line_style": "dashed",
+      "label": "In età imperiale Apollon è talvolta associato al sole (Helios).",
+      "source_label": "Burkert, Greek Religion",
+      "source_url": "https://www.trismegistos.org/god/105"
+    },
+    {
+      "god_a": 105, "god_b": 202, "strength": 0.48, "type": "affinity", "line_style": "dashed",
+      "label": "Apollon e Sol compaiono insieme in epigrafi greco-romane come divinità solari.",
+      "source_label": "Burkert, Greek Religion",
+      "source_url": "https://www.trismegistos.org/god/202"
+    },
+    {
+      "god_a": 114, "god_b": 202, "strength": 0.9, "type": "affinity", "line_style": "dashed",
+      "label": "Helios e Sol sono equivalenti latini del dio sole greco.",
+      "source_label": "Burkert, Greek Religion",
+      "source_url": "https://www.trismegistos.org/god/114"
+    },
+    {
+      "god_a": 107, "god_b": 233, "strength": 0.52, "type": "affinity", "line_style": "dashed",
+      "label": "Artemis e Bastet condividono ruoli di protettrici e cacciatrici.",
+      "source_label": "Hornung, Conoscenze segrete degli Egizi",
+      "source_url": "https://www.trismegistos.org/god/233"
+    },
+    {
+      "god_a": 98, "god_b": 233, "strength": 0.62, "type": "affinity", "line_style": "dashed",
+      "label": "Wadjet e Bastet sono le due dee dell'occhio, coppia leontocéfala del regno.",
+      "source_label": "Hornung, Conoscenze segrete degli Egizi",
+      "source_url": "https://www.trismegistos.org/god/98"
+    },
+    {
+      "god_a": 32, "god_b": 51, "strength": 0.42, "type": "affinity", "line_style": "dashed",
+      "label": "Horus e Montu sono entrambi divinità guerriere del regno.",
+      "source_label": "Hornung, Conoscenze segrete degli Egizi",
+      "source_url": "https://www.trismegistos.org/god/51"
+    },
+    {
+      "god_a": 65, "god_b": 71, "strength": 0.42, "type": "affinity", "line_style": "dashed",
+      "label": "Nella teologia memfita tarda Ptah e Osiris si integrano nel ciclo cosmico.",
+      "source_label": "Assmann, Storia della religione egizia",
+      "source_url": "https://www.trismegistos.org/god/71"
+    },
+    {
+      "god_a": 27, "god_b": 93, "strength": 0.42, "type": "affinity", "line_style": "dashed",
+      "label": "Hathor e Thoeris (Taweret) proteggono la casa e il parto.",
+      "source_label": "Hornung, Conoscenze segrete degli Egizi",
+      "source_url": "https://www.trismegistos.org/god/93"
+    },
+    {
+      "god_a": 105, "god_b": 122, "strength": 0.55, "type": "affinity", "line_style": "dashed",
+      "label": "Leto è madre di Apollon nella genealogia olimpica.",
+      "source_label": "Burkert, Greek Religion",
+      "source_url": "https://www.trismegistos.org/god/122"
+    },
+    {
+      "god_a": 107, "god_b": 122, "strength": 0.55, "type": "affinity", "line_style": "dashed",
+      "label": "Leto è madre di Artemis nella mitologia greca.",
+      "source_label": "Burkert, Greek Religion",
+      "source_url": "https://www.trismegistos.org/god/107"
+    },
+    {
+      "god_a": 118, "god_b": 127, "strength": 0.35, "type": "affinity", "line_style": "dashed",
+      "label": "Hermes e Pan sono legati nella tradizione pastorale greca.",
+      "source_label": "Burkert, Greek Religion",
+      "source_url": "https://www.trismegistos.org/god/127"
+    },
+    {
+      "god_a": 111, "god_b": 118, "strength": 0.3, "type": "affinity", "line_style": "dashed",
+      "label": "Associazione letteraria marginale tra Dionysos e Hermes.",
+      "source_label": "Burkert, Greek Religion",
+      "source_url": "https://www.trismegistos.org/god/111"
+    },
+    {
+      "god_a": 6, "god_b": 131, "strength": 0.76, "type": "equation", "line_style": "dotted",
+      "label": "Zeus Ammon: equazione greco-egizia presso l'oracolo di Siwa.",
+      "source_label": "Erodoto, Storie II",
+      "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+2.54"
+    },
+    {
+      "god_a": 102, "god_b": 131, "strength": 0.76, "type": "equation", "line_style": "dotted",
+      "label": "Zeus Ammon identifica Amon con Zeus in età ellenistica.",
+      "source_label": "Erodoto, Storie II",
+      "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+2.54"
+    },
+    {
+      "god_a": 67, "god_b": 114, "strength": 0.82, "type": "equation", "line_style": "dotted",
+      "label": "Ra assimilato a Helios nelle fonti greco-egizie.",
+      "source_label": "Plutarco, De Iside et Osiride",
+      "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+De+Iside+et+Osiride"
+    },
+    {
+      "god_a": 67, "god_b": 202, "strength": 0.85, "type": "equation", "line_style": "dotted",
+      "label": "Ra equiparato a Sol in epigrafi e testi greco-romani in Egitto.",
+      "source_label": "Bricault & Versluys, Isis on the Nile",
+      "source_url": "https://www.trismegistos.org/god/67"
+    },
+    {
+      "god_a": 32, "god_b": 105, "strength": 0.72, "type": "equation", "line_style": "dotted",
+      "label": "Erodoto identifica Apollon con Horus.",
+      "source_label": "Erodoto, Storie II.156",
+      "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+2.156"
+    },
+    {
+      "god_a": 27, "god_b": 104, "strength": 0.86, "type": "equation", "line_style": "dotted",
+      "label": "Hathor assimilata ad Afrodite in epoca tolemaica e romana.",
+      "source_label": "Plutarco, De Iside et Osiride",
+      "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+De+Iside+et+Osiride"
+    },
+    {
+      "god_a": 31, "god_b": 117, "strength": 0.78, "type": "equation", "line_style": "dotted",
+      "label": "Harsaphes di Eracleopoli è assimilato a Eracle.",
+      "source_label": "Hornung, Conoscenze segrete degli Egizi",
+      "source_url": "https://www.trismegistos.org/god/31"
+    },
+    {
+      "god_a": 32, "god_b": 117, "strength": 0.74, "type": "equation", "line_style": "dotted",
+      "label": "Horus armato (Harwer) assimilato a Herakles in tradizione greco-egizia.",
+      "source_label": "Bricault & Versluys, Isis on the Nile",
+      "source_url": "https://www.trismegistos.org/god/117"
+    },
+    {
+      "god_a": 82, "god_b": 117, "strength": 0.48, "type": "equation", "line_style": "dotted",
+      "label": "Sobek-Herakles nel Fayum (Chora Sopdet): equazione locale documentata.",
+      "source_label": "Bricault & Versluys, Isis on the Nile",
+      "source_url": "https://www.trismegistos.org/god/82"
+    },
+    {
+      "god_a": 96, "god_b": 107, "strength": 0.72, "type": "equation", "line_style": "dotted",
+      "label": "Thriphis nel Delta è assimilata ad Artemis.",
+      "source_label": "TM Gods",
+      "source_url": "https://www.trismegistos.org/god/96"
+    },
+    {
+      "god_a": 65, "god_b": 111, "strength": 0.8, "type": "equation", "line_style": "dotted",
+      "label": "Erodoto identifica Dionysos con Osiris.",
+      "source_label": "Erodoto, Storie II.42",
+      "source_url": "https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+2.42"
+    },
+    {
+      "god_a": 17, "god_b": 127, "strength": 0.58, "type": "equation", "line_style": "dotted",
+      "label": "Banebdjedet di Mendes è paragonato a Pan nelle fonti greco-egizie.",
+      "source_label": "Hornung, Conoscenze segrete degli Egizi",
+      "source_url": "https://www.trismegistos.org/god/17"
+    },
+    {
+      "god_a": 27, "god_b": 722, "strength": 0.58, "type": "equation", "line_style": "dotted",
+      "label": "Eileithyia greca associata a Hathor nei contesti del parto.",
+      "source_label": "Bricault & Versluys, Isis on the Nile",
+      "source_url": "https://www.trismegistos.org/god/722"
+    },
+    {
+      "god_a": 93, "god_b": 722, "strength": 0.64, "type": "equation", "line_style": "dotted",
+      "label": "Eileithyia e Thoeris (Taweret) condividono il ruolo di protettrici del parto.",
+      "source_label": "Bricault & Versluys, Isis on the Nile",
+      "source_url": "https://www.trismegistos.org/god/93"
+    },
+    {
+      "god_a": 103, "god_b": 111, "strength": 0.62, "type": "equation", "line_style": "dotted",
+      "label": "Antinoos è associato a Dionysos nel culto imperiale.",
+      "source_label": "Vout, Power and eroticism",
+      "source_url": "https://www.trismegistos.org/god/103"
+    },
+    {
+      "god_a": 103, "god_b": 118, "strength": 0.38, "type": "equation", "line_style": "dotted",
+      "label": "Antinoos occasionalmente rappresentato con attributi di Hermes.",
+      "source_label": "Vout, Power and eroticism",
+      "source_url": "https://www.trismegistos.org/god/103"
+    },
+    {
+      "god_a": 130, "god_b": 131, "strength": 0.4, "type": "equation", "line_style": "dotted",
+      "label": "Serapis e Zeus compaiono in epigrafi greco-romane come divinità sovrane.",
+      "source_label": "Bricault & Versluys, Isis on the Nile",
+      "source_url": "https://www.trismegistos.org/god/130"
+    }
+  ]
+}

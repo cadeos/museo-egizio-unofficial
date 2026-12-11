@@ -1,0 +1,253 @@
+{
+  "source": "Profili per il visualizzatore · illustrazioni egizie Wikimedia Commons solo per divinità egizie; dèi greco-romani senza immagine.",
+  "gods": {
+    "6": {
+      "name": "Amoun",
+      "description": "Amun (in greco Amoun o Ammon) è una delle grandi divinità dell'Egitto, legata a Tebe e al potere reale. Spesso raffigurato con corona a doppio piumaggio, fu associato al vento e al mistero creativo, e in epoca tardo-egizia congiunto a Ra come Amun-Ra.",
+      "image": {
+        "file": "god-6.png",
+        "wikimedia": "Amun.svg"
+      }
+    },
+    "102": {
+      "name": "Ammon",
+      "description": "Forma greca di Amun, particolarmente diffusa nel Mediterraneo ellenistico e romano. Il culto di Zeus-Ammon e l'oracolo di Siwa ne attestano la ricezione fuori dall'Egitto, mantenendo il legame con la sovranità e l'ordine cosmico.",
+      "image": {
+        "file": "god-102.svg",
+        "wikimedia": "Amun.svg"
+      }
+    },
+    "103": {
+      "name": "Antinoos",
+      "description": "Antinoo, amato dell'imperatore Adriano, fu divinizzato dopo la morte nel Nilo (130 d.C.). Culto diffuso in tutto l'impero: nelle fonti egiziane compare come dio giovanile legato al ciclo nilotico e alla rigenerazione.",
+      "image": {}
+    },
+    "104": {
+      "name": "Aphrodite",
+      "description": "Afrodite, dea greca dell'amore e della bellezza, è attestata in Egitto soprattutto in contesti greco-romani. Spesso in dialogo con Iside e Hathor, incarna la fertilità, l'armonia e la dimensione sensuale del sacro nel mondo mediterraneo.",
+      "image": {}
+    },
+    "12": {
+      "name": "Apis",
+      "description": "Apis è il toro sacro di Menfi, intermedio tra umano e divino: ogni esemplare designato era considerato manifestazione di Ptah (e in epoca successiva legato a Osiride-Apis). La sua morte e sepoltura inauguravano un nuovo ciclo di rinascita.",
+      "image": {}
+    },
+    "105": {
+      "name": "Apollon",
+      "description": "Apollo, dio greco della luce, della profezia e delle arti, compare in Egitto in santuari bilingui e contesti sincretici. Associato a Horus, Helios e a divinità solari locali, rappresenta ordine, chiaroveggenza e mediazione tra umani e dèi.",
+      "image": {}
+    },
+    "107": {
+      "name": "Artemis",
+      "description": "Artemide, dea della caccia e della luna nella tradizione greca, è documentata in Egitto in ambito greco-romano. Vicina a Bastet per la dimensione felina e protettrice, incarna la natura selvaggia, la protezione delle giovani donne e i passaggi di crescita.",
+      "image": {}
+    },
+    "16": {
+      "name": "Atoum",
+      "description": "Atum (Atoum) è un dio creatore dell'Enneade eliopolitana: dalla primordiale collina emersa dal Nun genera Shu e Tefnut. Simbolo di completamento e ciclo solare al tramonto, è raffigurato spesso con la corona bianca di Alto Egitto.",
+      "image": {
+        "file": "god-16.png",
+        "wikimedia": "Atum.svg"
+      }
+    },
+    "17": {
+      "name": "Banebdjet",
+      "description": "Banebdjedet (Banebdjet) è il dio-ariete di Mendes, legato alla fertilità e alla potenza regale. Il suo nome evoca «il dio ba del djed di Mendes»: incarna stabilità politica e rigenerazione, in dialogo con Osiride e con le teologie del Delta.",
+      "image": {
+        "file": "god-17.png",
+        "wikimedia": "Banebdjedet.svg"
+      }
+    },
+    "233": {
+      "name": "Bastet",
+      "description": "Bastet, dea dal volto felino, protegge la casa, la gioia e la maternità; a Bubasti era onorata con feste e musica. In epoca più antica associata al leone, in età tarda assume il carattere più mite del gatto domestico.",
+      "image": {
+        "file": "god-233.png",
+        "wikimedia": "Bastet.svg"
+      }
+    },
+    "111": {
+      "name": "Dionysos",
+      "description": "Dioniso, dio greco dell'estasi, del vino e della vegetazione che rinasce, trova in Egitto parallelismi con Osiride e con culti di rigenerazione. Le attestazioni greco-romane mostrano processioni, misteri e un legame tra morte simbolica e rinascita.",
+      "image": {}
+    },
+    "722": {
+      "name": "Eileithyia",
+      "description": "Eileithyia, dea greca del parto, compare in contesti egiziani di età tolemaica e romana, spesso accanto ad Iside e altre protettrici della maternità. Rappresenta il momento critico del nascere e la tutela delle donne in gravidanza.",
+      "image": {}
+    },
+    "23": {
+      "name": "Hapi",
+      "description": "Hapi è il dio del Nilo e della sua inondazione benefica: due figure, uno per l'Alto e uno per il Basso Egitto, legano le due terre. Con la sua abbondanza garantisce raccolti e prosperità; è raffigurato spesso con seni abbondanti e fasci di papiro o di loto.",
+      "image": {
+        "file": "god-23.png",
+        "wikimedia": "Hapy tying.svg"
+      }
+    },
+    "655": {
+      "name": "Harbekis",
+      "description": "Harbekis (Hor-behedet) è una forma locale di Horus, attestata soprattutto nel Delta e in contesti di protezione regale. Il nome richiama Horus di Behdet (Edfu): falco o leontocefalo, guardiano del faraone e degli spazi consacrati.",
+      "image": {
+        "file": "god-655.png",
+        "wikimedia": "Horus.svg"
+      }
+    },
+    "31": {
+      "name": "Harsaphes",
+      "description": "Harsaphes (Herishef) è un dio-ariete di Heracleopolis Magna, legato alla creazione, alla sovranità e al ciclo osiriaco. «Colui che è sulla sua falde» unisce forza teriomorphica e ruolo di padre degli dèi nel pantheon locale.",
+      "image": {
+        "file": "god-31.png",
+        "wikimedia": "Heryshaf.svg"
+      }
+    },
+    "607": {
+      "name": "Haryotes",
+      "description": "Haryotes è una forma di Horus legata ad Athribis (Delta): dio falco o bambino divino in triadi locali. Come altre manifestazioni di Horus, protegge l'ordine cosmico e il legittimo potere, in dialogo con Iside e altre divinità del luogo.",
+      "image": {
+        "file": "god-607.png",
+        "wikimedia": "Horus.svg"
+      }
+    },
+    "27": {
+      "name": "Hathor",
+      "description": "Hathor è dea della bellezza, della musica, dell'amore e della gioia; madre del faraone e signora del Sinai. Rappresentata come vacca, donna con corna e disco solare, o sistrum in mano, accoglie i defunti nella montagna occidentale.",
+      "image": {
+        "file": "god-27.png",
+        "wikimedia": "Hathor.svg"
+      }
+    },
+    "114": {
+      "name": "Helios",
+      "description": "Helios, personificazione greca del sole, è attestato in Egitto in epoca romana in santuari e dediche bilingui. Sincretismo con Ra e con divinità solari locali: il disco radioso esprime il viaggio quotidiano del sole e la visibilità del divino.",
+      "image": {}
+    },
+    "117": {
+      "name": "Herakles",
+      "description": "Eracle, eroe e dio greco, è molto presente in Egitto tolemaico e romano. Identificato con Shu, Khonsu o forme locali di forza giovanile, incarna la vittoria sul caos, la protezione dei viandanti e la mediazione tra mondo umano e divino.",
+      "image": {}
+    },
+    "118": {
+      "name": "Hermes",
+      "description": "Hermes, messaggero degli dèi nella tradizione greca, in Egitto dialoga soprattutto con Thot: entrambi mediano tra mondi, custodiscono la scrittura e accompagnano le anime. Attestazioni da Alessandria e da siti del Delta e della valle.",
+      "image": {}
+    },
+    "32": {
+      "name": "Horos",
+      "description": "Horus (Horos in greco) è il dio falco, figlio di Iside e Osiride, vendicatore del padre e protettore del faraone vivente. L'occhio di Horus (wadjet) è simbolo di integrità e guarigione; molteplici forme locali ne articolano il culto.",
+      "image": {
+        "file": "god-32.png",
+        "wikimedia": "Horus.svg"
+      }
+    },
+    "39": {
+      "name": "Isis",
+      "description": "Iside è la grande maga e madre divina: cerca e ricompone Osiride, protegge Horus e i mortali. Il suo culto si estende ben oltre l'Egitto in età ellenistica e romana, portando temi di maternità, compianto e rigenerazione.",
+      "image": {
+        "file": "god-39.png",
+        "wikimedia": "Isis.svg"
+      }
+    },
+    "122": {
+      "name": "Leto",
+      "description": "Leto, titanide greca madre di Apollo e Artemide, compare in dediche egiziane di età tolemaica e romana. Rappresenta la maternità protetta e il legame tra santuari del mondo greco e comunità installate in Egitto.",
+      "image": {}
+    },
+    "51": {
+      "name": "Montou",
+      "description": "Montu (Montou) è il dio-falco guerriero di Tebe, prima dell'ascesa di Amun. Signore dell'urto e della vittoria militare, era onorato a Medamud e Karnak; spesso raffigurato con elmo piumato e braccio armato.",
+      "image": {
+        "file": "god-51.png",
+        "wikimedia": "Montu.svg"
+      }
+    },
+    "125": {
+      "name": "Neilos",
+      "description": "Neilos è la personificazione greca del fiume Nilo, raffigurato come dio reclino con cornucopia e creature fluviali. Nei contesti egiziani esprime l'abbondanza dell'inondazione e l'identità del paese intorno al suo grande fiume.",
+      "image": {}
+    },
+    "65": {
+      "name": "Osiris",
+      "description": "Osiride è signore dell'oltretomba e della vegetazione che rinasce: ucciso e ricomposto da Iside, diventa modello di ogni defunto che aspira alla vita eterna. La sua iconografia mummiforme e il ciclo del grano strutturano la religiosità egizia.",
+      "image": {
+        "file": "god-65.png",
+        "wikimedia": "Standing Osiris edit1.svg"
+      }
+    },
+    "127": {
+      "name": "Pan",
+      "description": "Pan, dio greco della natura selvaggia e dei pastori, è attestato in Egitto in contesti greco-romani del deserto e del Fayyum. Con le sue corna e il siringe evoca confini, istinto e la presenza del divino fuori dalla città coltivata.",
+      "image": {}
+    },
+    "71": {
+      "name": "Ptah",
+      "description": "Ptah è il demiurgo di Menfi: con la parola e il pensiero fa esistere il cosmo. Patrono degli artigiani e degli architetti, è raffigurato mummiforme e fasciato; nel triade memfita regna accanto a Sekhmet e Nefertem.",
+      "image": {
+        "file": "god-71.png",
+        "wikimedia": "Ptah.svg"
+      }
+    },
+    "67": {
+      "name": "Ra",
+      "description": "Ra è il dio del sole di Eliopoli, viaggiando nel cielo di giorno e nell'oltretomba di notte. Re degli dèi e padre del faraone, si fonde spesso con Amun (Amun-Ra) e con Horus (Ra-Horakhty) nelle teologie della valle.",
+      "image": {
+        "file": "god-67.png",
+        "wikimedia": "Ra-Horakhty.svg"
+      }
+    },
+    "130": {
+      "name": "Sarapis",
+      "description": "Sarapis è una divinità sincretica promossa in età tolemaica: unisce aspetti di Osiride-Apis, Zeus e altre figure. Signore della rigenerazione e della guarigione, il suo culto si diffuse dal Serapeo di Alessandria in tutto il Mediterraneo.",
+      "image": {}
+    },
+    "166": {
+      "name": "Set",
+      "description": "Seth (Set) è dio del deserto, della tempesta e del caos necessario: omicida di Osiride e avversario di Horus, ma anche protettore del sole notturno. La sua iconografia con animale enigmatico riflette ambiguità e potenza liminale.",
+      "image": {
+        "file": "god-166.svg",
+        "wikimedia": "Set.svg"
+      }
+    },
+    "82": {
+      "name": "Sobek",
+      "description": "Sobek è il dio coccodrillo delle paludi e del Nilo: forza primordiale e protezione del faraone. Culti importanti a Kom Ombo e nel Fayyum; associato talvolta a Ra (Sobek-Ra) e alla fertilità delle acque.",
+      "image": {
+        "file": "god-82.png",
+        "wikimedia": "Sobek.svg"
+      }
+    },
+    "202": {
+      "name": "Sol",
+      "description": "Sol (Sol Invictus) è la personificazione romana del sole invitto, attestata in Egitto in epoca imperiale. Vicino a Ra, Helios e Apollo, esprime il sole come garante dell'ordine imperiale e della vittoria eterna.",
+      "image": {}
+    },
+    "93": {
+      "name": "Thoeris",
+      "description": "Tauret (Thoeris in greco) è la grande dea ippopotama protettrice del parto e della casa. Con ventre gravido e amuleto apotropaico, scaccia demoni notturni; spesso associata a Bes e a Hathor nelle stele domestiche.",
+      "image": {
+        "file": "god-93.png",
+        "wikimedia": "Taweret.svg"
+      }
+    },
+    "96": {
+      "name": "Thriphis",
+      "description": "Triphis (Thriphis) è una dea locale di Panopolis (Akhmim), moglie di Min e madre del Horus cinese. Poco nota fuori dal suo centro di culto, rappresenta la triade cittadina e la fertilità agricola dell'Alto Egitto.",
+      "image": {
+        "file": "god-96.png",
+        "wikimedia": "Min.svg"
+      }
+    },
+    "98": {
+      "name": "Wadjet",
+      "description": "Wadjet è la cobra protettrice del Basso Egitto, signora del Delta e dello «occhio sinistro» del sole. Con il cobra sui diademi reali (uraeo), difende il faraone; in coppia con Nekhbet delimita la terra egizia.",
+      "image": {
+        "file": "god-98.png",
+        "wikimedia": "Wadjet (Deity).svg"
+      }
+    },
+    "131": {
+      "name": "Zeus",
+      "description": "Zeus, re degli dèi greci, in Egitto è soprattutto noto come Zeus-Ammon: ramo cornuto dell'oasi di Siwa e modelli di sovranità ellenistica. Incarna autorità celeste, oracoli e il legame tra potere politico e favore divino.",
+      "image": {}
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paths_index": [
+    {
+      "id": "sentiero-drovetti",
+      "locale": "it",
+      "title": "Il Nilo nel tempo",
+      "subtitle": "Dal terzo piano alla Galleria dei Re",
+      "file": "paths/sentiero-drovetti-it.json",
+      "clues_count": 8,
+      "visit_order": "Piano 3 → 2 → 1 → Terra"
+    },
+    {
+      "id": "drovetti-trail",
+      "locale": "en",
+      "title": "The Nile Through Time",
+      "subtitle": "From the third floor to the Gallery of Kings",
+      "file": "paths/drovetti-trail-en.json",
+      "clues_count": 8,
+      "visit_order": "Floor 3 → 2 → 1 → Ground"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "id": "sentiero-drovetti",
+  "locale": "it",
+  "title": "Il Nilo nel tempo",
+  "subtitle": "Dal terzo piano alla Galleria dei Re",
+  "intro": "La visita al Museo Egizio parte dal terzo piano e scende nel tempo fino al piano terra. Ogni indizio apre con una quartina — poi una domanda secca: la risposta è davanti a te, in sala.",
+  "visit_order": "Piano 3 → Piano 2 → Piano 1 → Piano Terra",
+  "clues": [
+    {
+      "id": "clue-01",
+      "step": 1,
+      "room": "Piano 3 · Galleria della Scrittura",
+      "riddle": "A Deir el-Medina i tagliapietre alzarono voce,\nper il grano negato scesero in piazza con furore.\nUn papiro ne narrò lo sciopero, riga dopo riga,\ncon mano più rapida dei segni sul muro del tempio.\n\nCome si chiama quella grafia corsiva dell'egiziano antico?",
+      "password": "ieratico",
+      "accept": ["ieratico", "ieratica"],
+      "hint": "Cerca il papiro che narra la protesta dei lavoratori di Deir el-Medina: il pannello accanto spiega quale tipo di scrittura usavano gli scribi per i documenti di cancelleria.",
+      "success": "Ieratico! Nella Galleria della Scrittura scopri come i scribi abbreviavano i segni sacri per l'amministrazione quotidiana.",
+      "source": {
+        "catalog": "papiri",
+        "inventory_number": "Cat. 1880",
+        "document_id": 131,
+        "title": "Papiro dello sciopero",
+        "page_url": "https://collezionepapiri.museoegizio.it/it-IT/document/131/",
+        "location": "Piano 3 · Galleria della Scrittura",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-02",
+      "step": 2,
+      "room": "Piano 2 · Sala 02",
+      "riddle": "Prima delle piramidi, a Gebelein nel deserto,\nun corpo fu affidato alla sabbia e al sole cocente.\nNé bitume né bende — solo l'aria arsa lo conservò,\ndono silente del caldo, prima dell'artigiano sapiente.\n\nCome si chiama questo tipo di mummificazione?",
+      "password": "naturale",
+      "accept": ["naturale", "mummificazione naturale", "naturalmente"],
+      "hint": "In questa sala un corpo predinastico giace senza imbalsamazione artificiale: leggi sulla targa come il museo descrive il modo in cui è stato preservato.",
+      "success": "Mummificazione naturale! Il caldo e l'aridità del deserto disidratarono il corpo millenni prima della tecnica dell'imbalsamazione.",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Suppl. 293",
+        "material_id": "S_293",
+        "title": "Corpo di adulto mummificato naturalmente",
+        "page_url": "https://collezioni.museoegizio.it/it-IT/material/S_293/",
+        "location": "Museo / Piano 2 / Sala 02 / Vetrina 01",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-03",
+      "step": 3,
+      "room": "Piano 2 · Sala 03 — Tomba di Iti e Neferu",
+      "riddle": "Nella tomba di Iti le pareti raccontano la caccia antica,\nl'uomo corre nel dipinto con un cane al suo fianco.\nMuso lungo, zampe leggere, più agile dell'asino in festa,\nfedele compagno di corsa nell'arena dipinta.\n\nQuale razza di cane accompagna Iti nella scena?",
+      "password": "levriero",
+      "accept": ["levriero", "greyhound"],
+      "hint": "Nella ricostruzione della tomba di Iti e Neferu, trova la scena della caccia: osserva quale cane accompagna il padrone nella corsa.",
+      "success": "Il levriero! Le pitture parietali di Iti e Neferu sono tra le più antiche scene di vita quotidiana conservate al museo.",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Suppl. 14354/01",
+        "material_id": "S_14354_01",
+        "title": "Pittura parietale: Iti con levriero",
+        "page_url": "https://collezioni.museoegizio.it/it-IT/material/S_14354_01/",
+        "location": "Museo / Piano 2 / Sala 03 / Parete",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-04",
+      "step": 4,
+      "room": "Piano 1 · Sala 07 — Tomba di Kha",
+      "riddle": "Schiaparelli trovò intatta la tomba del sovrintendente Kha,\ncon offerte e doni per l'eternità custodita.\nSul cofanetto dipinto la sposa riceve libagioni accanto a lui,\ncon i figli che portano omaggi alla coppia amata.\n\nCome si chiama la moglie di Kha?",
+      "password": "merit",
+      "accept": ["merit", "mérit"],
+      "hint": "Nella vetrina del cofanetto dipinto, due coniugi sono raffigurati mentre accolgono doni: il titolo dell'opera nomina entrambi.",
+      "success": "Merit! La tomba TT8 è un caso unico: il corredo completo di una coppia di artigiani, non di faraoni.",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Suppl. 8212",
+        "material_id": "S_8212",
+        "title": "Cofanetto con Kha e Merit che ricevono offerte",
+        "page_url": "https://collezioni.museoegizio.it/it-IT/material/S_8212/",
+        "location": "Museo / Piano 1 / Sala 07 / Vetrina 09",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-05",
+      "step": 5,
+      "room": "Piano 1 · Sala del Papiro dei Re",
+      "riddle": "Drovetti portò un rotolo che i re elenca per fila,\nda Geb il dio della terra fino al Secondo Periodo ancora.\nAnni e mesi di regni, cartigli in colonna sul verso del papiro —\nManetone avrebbe dato l'anima per quella memoria.\n\nQuante colonne di faraoni si conservano sul verso?",
+      "password": "11",
+      "accept": ["11", "undici"],
+      "hint": "Davanti al Canone Reale di Torino, cerca nel testo esplicativo quante file verticali di faraoni sono giunte fino a noi.",
+      "success": "Undici colonne! Questo documento è tra i più preziosi al mondo per ricostruire la cronologia dei faraoni.",
+      "source": {
+        "catalog": "papiri",
+        "inventory_number": "Cat. 1874",
+        "document_id": 97,
+        "title": "Papiro dei Re / Canone Reale di Torino",
+        "page_url": "https://collezionepapiri.museoegizio.it/it-IT/document/97/",
+        "location": "Piano 1 · Medio e Nuovo Regno",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-06",
+      "step": 6,
+      "room": "Piano 1 · Sala 06 DEM — Cappella di Maya",
+      "riddle": "Nella cappella di Maya i colori brillano ancora oggi,\ncieli e piume dipinti con polvere di montagna.\nIl verde nasce da un minerale legato al rame e all'acqua,\nnon da ocra né carbone — ma da pietra di vena profonda.\n\nCome si chiama quel pigmento verde?",
+      "password": "malachite",
+      "accept": ["malachite"],
+      "hint": "La scheda tecnica della Cappella di Maya elenca i pigmenti minerali degli artisti: trova quale di essi si ottiene dal rame idratato.",
+      "success": "Malachite! La cappella di Maya, vicina alla tomba di Kha, è un laboratorio a cielo aperto sulla tecnica pittorica egizia.",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Suppl. 7910",
+        "material_id": "S_7910",
+        "title": "Cappella di Maya",
+        "page_url": "https://collezioni.museoegizio.it/it-IT/material/S_7910/",
+        "location": "Museo / Piano 1 / Sala 06 DEM / Vetrina 11",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-07",
+      "step": 7,
+      "room": "Piano Terra · Sala 14 — Galleria dei Re",
+      "riddle": "Il colosso di Karnak troneggia nella sala dei re,\nRamesse seduto calpesta i nemici sotto i sandali.\nAi lati del trono una regina e un principe in eterno riposo,\ncompagna del faraone celebrata nei templi tebani.\n\nCome si chiama la regina scolpita ai piedi di Ramesse II?",
+      "password": "nefertari",
+      "accept": ["nefertari"],
+      "hint": "Alla base della statua colossale del faraone seduto, una figura femminile è scolpita accanto al principe: la targa del reperto la identifica.",
+      "success": "Nefertari! Champollion, nel 1824, definì questa statua «l'Apollo del Belvedere egizio».",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Cat. 1380",
+        "material_id": "Cat_1380",
+        "title": "Statua di Ramesse II",
+        "page_url": "https://collezioni.museoegizio.it/it-IT/material/Cat_1380/",
+        "location": "Museo / Piano Terra / Sala 14",
+        "on_display": true
+      }
+    },
+    {
+      "id": "clue-08",
+      "step": 8,
+      "room": "Piano Terra · Sala 14 — Galleria dei Re",
+      "riddle": "Seti II avanza nella galleria di pietra,\ngamba sinistra in fuori, stendardo alzato verso il cielo.\nIn vetta non un'aquila romana ma il simbolo del patrono di Tebe,\ncolui che ogni alba rinasca dal caos nel deserto.\n\nQuale dio è raffigurato in cima allo stendardo?",
+      "password": "amon",
+      "accept": ["amon", "ammon", "amun"],
+      "hint": "Osserva lo stendardo che il faraone tiene in mano: nella parte superiore è raffigurata l'insegna del dio patrono di Tebe.",
+      "success": "Amon! Hai completato il percorso dal terzo piano alla Galleria dei Re — duemila anni di storia egizia in otto tappe.",
+      "source": {
+        "catalog": "collezioni",
+        "inventory_number": "Cat. 1383",
+        "material_id": "Cat_1383",
+        "title": "Statua di Seti II",
+        "page_url": "https://collezioni.museoegizio.it/it-IT/material/Cat_1383/",
+        "location": "Museo / Piano Terra / Sala 14",
+        "on_display": true
+      }
+    }
+  ]
+}
